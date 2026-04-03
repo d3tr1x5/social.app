@@ -75,7 +75,7 @@
             users.push(user1, user2);
 
             // посты
-            const post1 = { id: generateId(), userId: user1.id, imageUrl: "https://upload.wikimedia.org/wikipedia/commons/5/53/20190502_Newhaven_to_Dieppe_Ferry_5.jpg", caption: "Лучший закат! 🌅", createdAt: new Date().toISOString(), likes: [] };
+            const post1 = { id: generateId(), userId: user1.id, imageUrl: generateDemoImage("#f8c291", "Sunset"), caption: "Лучший закат! 🌅", createdAt: new Date().toISOString(), likes: [] };
             const post2 = { id: generateId(), userId: user2.id, imageUrl: generateDemoImage("#78e08f", "Mountain"), caption: "Горы зовут 🏔️", createdAt: new Date().toISOString(), likes: [] };
             const post3 = { id: generateId(), userId: user1.id, imageUrl: generateDemoImage("#82ccdd", "Coffee time"), caption: "Утро с кофе ☕", createdAt: new Date(Date.now() - 86400000).toISOString(), likes: [] };
             posts.push(post1, post2, post3);
@@ -198,7 +198,7 @@
         rootEl.innerHTML = `
             <div class="auth-screen">
                 <div class="auth-card">
-                    <div class="auth-logo">📸 d3tr1x.blog</div>
+                    <img src="/photo/Logo.png" alt="logo" class="auth-logo">
                     <div id="auth-form">
                         <input type="text" id="auth-username" placeholder="Имя пользователя" class="auth-input">
                         <input type="password" id="auth-password" placeholder="Пароль" class="auth-input">
@@ -274,7 +274,7 @@
         rootEl.innerHTML = `
             <div class="app">
                 <div class="header">
-                    <div class="logo">Instad3tr1x</div>
+                    <div class="logo">Netra</div>
                     <div class="header-actions">
                         <i class="fas fa-sign-out-alt" id="logout-btn"></i>
                     </div>

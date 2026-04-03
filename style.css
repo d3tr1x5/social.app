@@ -300,21 +300,20 @@
             align-items: center;
             min-height: 100vh;
             padding: 20px;
-            background: white;
+            background: #1f1f1f;
         }
         .auth-card {
             width: 100%;
             max-width: 350px;
-            background: white;
-            border: 1px solid #dbdbdb;
+            background: #1f1f1f;
+            border: 2px solid #424242;
             border-radius: 8px;
             padding: 30px 20px;
             text-align: center;
         }
         .auth-logo {
-            font-size: 40px;
-            font-weight: bold;
-            margin-bottom: 20px;
+            width: auto;
+            height: 130px;
         }
         .auth-input {
             width: 100%;
@@ -322,7 +321,8 @@
             padding: 12px;
             border: 1px solid #dbdbdb;
             border-radius: 6px;
-            background: #fafafa;
+            background: #1f1f1f;
+            color: #dbdbdb;
         }
         .auth-btn {
             background: #0095f6;
